@@ -1,0 +1,26 @@
+services:
+  backend:
+    build: ./backend-java
+    ports:
+      - "8080:8080"
+    depends_on:
+      - face_service
+    environment:
+      - DB_URL=jdbc:sqlite:/data/database.db
+    volumes:
+      - backend_data:/data
+
+  face_service:
+    build: ./face_service
+    ports:
+      - "5000:5000"
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  backend_data:

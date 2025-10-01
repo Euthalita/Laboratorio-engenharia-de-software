@@ -1,0 +1,51 @@
+
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.env.*  
+node_modules/
+dist/
+build/
+.idea/
+.vscode/
+*.iml
+
+/backend/target/
+/backend/.classpath
+/backend/.project
+/backend/.settings/
+/backend/*.iml
+
+# IDEs
+/backend/.idea/
+/backend/.vscode/
+
+# Maven
+/backend/logs/
+# Caso use Maven Wrapper
+/backend/mvnw
+/backend/mvnw.cmd
+/backend/.mvn/
+
+# Gradle (se aplicável)
+/backend/build/
+/backend/.gradle/
+/backend/gradle-app.setting
+
+/frontend/node_modules/
+/frontend/build/
+/frontend/dist/
+/frontend/.env
+/frontend/.env.*  # .env.production, etc.
+/frontend/.next/  # Caso use Next.js
+/frontend/.parcel-cache/  # Caso use Parcel
+
+# IDEs
+/frontend/.idea/
+/frontend/.vscode/
+/frontend/*.iml
+
+# Test coverage
+/frontend/coverage/
