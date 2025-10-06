@@ -1,13 +1,15 @@
 FROM node:18-alpine AS build
 
 WORKDIR /app
-COPY package.json package-lock.json ./
+COPY frontend/package.json frontend/package-lock.json ./
 RUN npm install
 
-COPY . .
+COPY frontend/. ./
 RUN npm run build
 
 # Servir com Nginx
 FROM nginx:alpine
 COPY --from=build /app/dist /usr/share/nginx/html
 EXPOSE 80
+
+
